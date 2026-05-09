@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ahmad Safii Lubis</title>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+ 
+:root{
+  --bg:#0f0f1a;
+  --card:rgba(255,255,255,0.05);
+  --text:#fff;
+  --primary:#7b3cff;
+}
+
+body.light{
+  --bg:#2f4463;
+  --text:#111;
+}
+
+body{
+  margin:0;
+  font-family:'Poppins';
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* NAV */
+nav{
+  position:fixed;
+  width:100%;
+  display:flex;
+  justify-content:space-between;
+  padding:15px 20px;
+  backdrop-filter:blur(10px);
+  background:var(--card);
+}
+
+nav ul{
+  display:flex;
+  gap:10px;
+  list-style:none;
+}
+
+nav li{
+  cursor:pointer;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:120px 20px;
+}
+
+.hero img{
+  width:140px;
+  border-radius:50%;
+  border:3px solid var(--primary);
+}
+
+.hero span{
+  color:var(--primary);
+}
+
+/* BUTTON */
+.btn{
+  padding:10px 20px;
+  border-radius:20px;
+  border:none;
+  cursor:pointer;
+}
+
+.btn-primary{
+  background:var(--primary);
+  color:white;
+}
+
+/* SECTION */
+section{
+  padding:80px 20px;
+}
+
+/* CARD */
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:15px;
+  margin:10px;
+}
+
+/* SKILL */
+.bar{
+  height:8px;
+  background:#333;
+  border-radius:10px;
+}
+
+.fill{
+  height:100%;
+  width:0;
+  background:var(--primary);
+}
+
+/* PROJECT */
+.project img{
+  width:100%;
+  border-radius:10px;
+}
+
+/* CONTACT */
+input,textarea{
+  width:100%;
+  margin:10px 0;
+  padding:10px;
+  border-radius:10px;
+  border:none;
+}
+
+/* WA */
+.wa{
+  position:fixed;
+  bottom:20px;
+  right:20px;
+  background:#25D366;
+  padding:15px;
+  border-radius:50%;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+}
+</style>
+</head>
+
+<body>
+  
+  
+<!-- NAV -->
+<nav>
+  <h2>Ahmad Safii</h2>
+  <ul>
+    <li onclick="go('home')">Beranda</li>
+    <li onclick="go('about')">Tentang</li>
+    <li onclick="go('skill')">Skill</li>
+    <li onclick="go('project')">Proyek</li>
+    <li onclick="go('contact')">Kontak</li>
+  </ul>
+
+  <button class="btn btn-primary" onclick="mode()">Mode</button>
+</nav>
+
+<!-- BERANDA -->
+<section class="hero" id="home">
+  <img src="unnamed.jpg.jpeg" alt="Deskripsi Gambar" width="400px"
+  height="200px">
+  <h1>Halo, Saya <span id="typing"></span></h1>
+  <p>Web Developer | Manajemen Informatika</p>
+</section>
+
+<!-- TENTANG -->
+<section id="about">
+  <h2>Tentang Saya</h2>
+  <div class="card">
+    <p>
+      Saya adalah mahasiswa Manajemen Informatika D3 yang memiliki minat
+      dalam pengembangan website modern dan teknologi digital.
+    </p>
+    <div class="hero-gallery">
+
+  
+  <!-- FOTO 1 -->
+  <img src="c:\Users\user\Pictures\Camera Roll\cari-sekolah-sekaligus-liburan-di-jepang.jpeg" alt="Foto 1">
+
+  <!-- FOTO 2 -->
+  <img src="c:\Users\user\Pictures\Camera Roll\tokyo-Odaiba1.jpg c:\Users\user\Pictures\Camera Roll\depositphotos_290682342-stock-photo-tokyo-japan-june-2019-ginza.jpg" alt="Foto 2">
+
+  <!-- FOTO 3 -->
+  <img src="c:\Users\user\Pictures\Camera Roll\depositphotos_290682342-stock-photo-tokyo-japan-june-2019-ginza.jpg" alt="Foto 3">
+  <img src="foto4.jpg" alt="Foto 4">
+<img src="foto5.jpg" alt="Foto 5">
+<body>
+
+<!-- TENTANG SAYA -->
+<section id="about">
+  <h2>Tentang Saya</h2>
+
+  <div class="card about">
+    <img src="profil.jpg" alt="Foto Profil">
+
+    <h3>Ahmad Safii Lubis</h3>
+
+    <p>
+      Halo! Saya adalah seorang pelajar yang tertarik
+      pada dunia teknologi dan desain website.
+    </p>
+
+    <a href="#project" class="btn">
+      Lihat Project
+    </a>
+  </div>
+</section>
+
+</body>
+
+</div>
+   <!-- FONT AWESOME -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+<div class="social">
+  <a href="https://instagram.com/ahmadsafii128" target="_blank">
+    <i class="fab fa-instagram"></i>
+  </a>
+
+  <a href="https://www.tiktok.com/@safii.ahmad15?_r=1&_t=ZS-96CsYUyld5u" target="_blank">
+    <i class="fab fa-tiktok"></i>
+  </a>
+
+  <a href="https://www.instagram.com/ahmadsafii6128?igsh=bXU0Y2N0NWR6ZHQz" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+</div>
+  </div>
+</section>
+
+<!-- SKILL -->
+<section id="skill">
+  <h2>Skill Saya</h2>
+
+  <p>HTML</p>
+  <div class="bar"><div class="fill" id="html"></div></div>
+
+  <p>CSS</p>
+  <div class="bar"><div class="fill" id="css"></div></div>
+
+  <p>JavaScript</p>
+  <div class="bar"><div class="fill" id="js"></div></div>
+</section>
+
+<!-- PROJECT -->
+<section id="project">
+  <h2>Proyek</h2>
+
+  <!-- Website Portofolio -->
+  <div class="card project">
+    <img src="portfolio.jpg" alt="Website Portofolio">
+    <h3>Website Portofolio</h3>
+    <p>
+      Website pribadi modern untuk menampilkan biodata,
+      skill, sosial media, dan hasil project.
+    </p>
+
+    <a href="#" class="btn">Lihat Website</a>
+  </div>
+
+  <!-- Website Toko -->
+  <div class="card project">
+    <img src="toko.jpg" alt="Website Toko">
+    <h3>Website Toko</h3>
+    <p>
+      Website toko online dengan tampilan modern,
+      katalog produk, harga, dan tombol pembelian.
+    </p>
+
+    <a href="#" class="btn">Lihat Website</a>
+  </div>
+
+</section>
+
+<!-- KONTAK -->
+<section id="contact">
+  <h2>Kontak Saya</h2>
+
+  <input type="text" placeholder="Nama">
+  <input type="email" placeholder="Email">
+  <textarea placeholder="Pesan"></textarea>
+
+  <button class="btn btn-primary">Kirim</button>
+</section>
+
+<!-- WA -->
+<a href="https://www.instagram.com/ahmadsafii6128?igsh=bXU0Y2N0NWR6ZHQz" class="wa">💬</a>
+
+<footer>
+  <p>© 2026 Ahmad Safii Lubis</p>
+</footer>
+
+<script>
+
+/* SCROLL */
+function go(id){
+  document.getElementById(id).scrollIntoView({behavior:'smooth'})
+}
+
+/* DARK MODE */
+function mode(){
+  document.body.classList.toggle("light")
+}
+
+/* TYPING */
+let text="Ahmad Safii Lubis";
+let i=0;
+function typing(){
+  if(i<text.length){
+    document.getElementById("typing").innerHTML+=text.charAt(i);
+    i++;
+    setTimeout(typing,80);
+  }
+}
+typing();
+
+/* SKILL */
+window.addEventListener("scroll",()=>{
+  if(window.scrollY>300){
+    document.getElementById("html").style.width="90%";
+    document.getElementById("css").style.width="80%";
+    document.getElementById("js").style.width="70%";
+  }
+});
+
+</script>
+
+</body>
+</html>
+</heaord>
+<body>
+  
+</body>
+</html>
